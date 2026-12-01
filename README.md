@@ -95,6 +95,35 @@ https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu
 
 ---
 
+## 困ったとき
+
+### ページが 404 になる
+
+**ほとんどの場合、Pages の設定がオンになっていません。**
+
+1. https://github.com/minobordo49-ship-it/bukken-share/settings/pages を開く
+2. 「Build and deployment」の **Source** が **「GitHub Actions」** になっているか確認する
+3. なっていなければ、そう変える
+4. そのあと `2-公開.bat` をダブルクリックして、もう一度送る
+5. 2分から3分待つ
+
+### 設定したのに、まだ 404
+
+公開の作業が失敗しているかもしれません。
+
+https://github.com/minobordo49-ship-it/bukken-share/actions
+
+を開いて、一番上の行に**赤い×**が付いていたら失敗しています。その行を押すと理由が出ます。
+
+緑のチェックなら成功しているので、あと1分ほど待ってから、もう一度URLを開いてみてください。
+
+### ブラウザが古い画面を覚えている
+
+一度 404 を見たあとは、ブラウザが404を覚えていることがあります。
+**Ctrl キーを押しながら F5** を押すと、読み直します。
+
+---
+
 ## 物件を追加するとき
 
 `docs/b-yk7ftbzbxtdq/` の中に、物件ごとのフォルダを作ってください。
