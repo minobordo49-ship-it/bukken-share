@@ -552,3 +552,25 @@ a.brand:hover .ja { text-decoration: underline; }
 .back-link:hover .ja { text-decoration: underline; }
 .operator { margin: 14px 0 0; }
 .operator .vi { margin-top: 2px; }
+/* ---------- 物件の段階バッジ（3種類） ----------
+   status-shoukai … 紹介中（市場に出ている物件。掲載価格を表示）
+   status-soudan  … 価格応相談（交渉中。価格は伏せる）
+   status-hanbai  … 販売中（自社所有。当社の販売価格を表示）
+   ------------------------------------------------ */
+.status {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 5px 12px;
+  border-radius: 2px;
+  line-height: 1.5;
+  vertical-align: top;
+  margin-left: 6px;
+}
+.status .ja, .status .vi { display: inline; color: inherit; }
+.status .vi { font-weight: 400; margin-left: 0.6em; opacity: 0.88; letter-spacing: 0.01em; }
+.status-soudan  { background: var(--black); color: var(--white); }
+.status-hanbai  { background: var(--red);   color: var(--white); }
+.status-shoukai { background: var(--white); color: var(--black); border: 1px solid var(--black); }
+.spec-table td .status { margin-left: 0; }

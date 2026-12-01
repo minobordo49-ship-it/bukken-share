@@ -52,7 +52,24 @@
   .card img { width:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .25s ease; }
   .card a.thumb:hover img { transform:scale(1.04); }
   .card-body { padding:20px; display:flex; flex-direction:column; flex:1; }
-  .pref { display:inline-block; background:var(--red); color:var(--white); font-size:11px; font-weight:700; letter-spacing:.1em; padding:4px 11px; border-radius:2px; margin-bottom:12px; align-self:flex-start; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
+  .pref { display:inline-block; background:var(--red); color:var(--white); font-size:11px; font-weight:700; letter-spacing:.1em; padding:4px 11px; border-radius:2px; line-height:1.6; }
+
+  /* 物件の段階バッジ（3種類）
+     status-shoukai … 紹介中（市場に出ている物件。掲載価格を表示）
+     status-soudan  … 価格応相談（交渉中。価格は伏せる）
+     status-hanbai  … 販売中（自社所有。当社の販売価格を表示） */
+  .status { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.06em; padding:4px 11px; border-radius:2px; line-height:1.6; }
+  .status .ja, .status .vi { display:inline; color:inherit; }
+  .status .vi { font-weight:400; margin-left:.6em; opacity:.88; letter-spacing:.01em; }
+  .status-soudan  { background:var(--black); color:var(--white); }
+  .status-hanbai  { background:var(--red); color:var(--white); }
+  .status-shoukai { background:var(--white); color:var(--black); border:1px solid var(--black); }
+
+  .legend { list-style:none; margin:18px 0 0; padding:14px 16px; background:var(--gray-bg); border-radius:3px; font-size:13px; display:grid; gap:8px; }
+  .legend li { display:flex; gap:10px; align-items:flex-start; }
+  .legend .status { flex-shrink:0; min-width:150px; text-align:center; }
+  .legend .vi { font-size:12px; }
   .card h2 { font-size:18px; font-weight:700; margin:0 0 12px; line-height:1.5; }
   .card h2 .vi { font-size:12.5px; margin-top:5px; }
   .spec { list-style:none; margin:0 0 16px; padding:0; border-top:1px solid var(--line); }
@@ -125,9 +142,19 @@
       <span class="vi">Danh sách bất động sản</span>
     </h1>
     <p>
-      <span class="ja">賃料・価格はお問い合わせください。ベトナム語でご連絡いただけます。</span>
-      <span class="vi">Vui lòng liên hệ để biết giá thuê và giá bán. Bạn có thể liên hệ bằng tiếng Việt.</span>
+      <span class="ja">ベトナム語でご連絡いただけます。</span>
+      <span class="vi">Bạn có thể liên hệ bằng tiếng Việt.</span>
     </p>
+    <ul class="legend">
+      <li>
+        <span class="status status-hanbai"><span class="ja">販売中</span><span class="vi">Đang bán</span></span>
+        <span><span class="ja">当社が所有する物件です。販売価格を表示しています。</span><span class="vi">Bất động sản thuộc sở hữu của chúng tôi. Có hiển thị giá bán.</span></span>
+      </li>
+      <li>
+        <span class="status status-soudan"><span class="ja">価格応相談</span><span class="vi">Giá thương lượng</span></span>
+        <span><span class="ja">価格は個別にご案内します。お問い合わせください。</span><span class="vi">Giá sẽ được thông báo riêng. Vui lòng liên hệ.</span></span>
+      </li>
+    </ul>
   </div>
 </div>
 
@@ -135,13 +162,21 @@
   <div class="wrap">
     <ul class="cards">
 
-      <!-- ▼ 物件をふやすときは、この <li> ごとコピーしてください -->
+      <!-- ▼ 物件をふやすときは、この <li> ごとコピーしてください
+           段階バッジは次の3つから選びます（README「物件の段階と価格の出し方」参照）
+             販売中    : <span class="status status-hanbai"><span class="ja">販売中</span><span class="vi">Đang bán</span></span>
+             価格応相談 : <span class="status status-soudan"><span class="ja">価格応相談</span><span class="vi">Giá thương lượng</span></span>
+             紹介中    : <span class="status status-shoukai"><span class="ja">紹介中</span><span class="vi">Đang giới thiệu</span></span>
+      -->
       <li class="card">
         <a class="thumb" href="b-yk7ftbzbxtdq/matsusaka-otsu/">
           <img src="b-yk7ftbzbxtdq/matsusaka-otsu/images/01.jpg" alt="三重県松阪市大津町 平屋一戸建ての外観" loading="lazy">
         </a>
         <div class="card-body">
-          <span class="pref">三重県松阪市 / MIE</span>
+          <div class="tags">
+            <span class="pref">三重県松阪市 / MIE</span>
+            <span class="status status-soudan"><span class="ja">価格応相談</span><span class="vi">Giá thương lượng</span></span>
+          </div>
           <h2>
             <span class="ja">大津町　木造平屋の一戸建て</span>
             <span class="vi">Nhà trệt bằng gỗ tại Otsu-cho</span>
@@ -165,7 +200,7 @@
             </li>
           </ul>
           <p class="price">
-            <span class="ja">賃料・価格はお問い合わせください</span>
+            <span class="ja">価格はお問い合わせください</span>
             <span class="vi">Vui lòng liên hệ để biết giá</span>
           </p>
           <a class="more" href="b-yk7ftbzbxtdq/matsusaka-otsu/">
