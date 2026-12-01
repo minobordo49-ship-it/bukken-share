@@ -534,3 +534,21 @@ section[id] { scroll-margin-top: 72px; }
   .contact-card { border: 1px solid #999; }
   .contact-card a, .contact-card .label, .contact-card .hint { color: #000; }
 }
+
+/* ---------- 空き家の管理人とのつながり ---------- */
+a.brand { text-decoration: none; color: var(--black); }
+a.brand:hover .ja { text-decoration: underline; }
+.back-link {
+  display: block;
+  width: fit-content;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--black);
+  text-decoration: none;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+.back-link .vi { font-size: 11.5px; font-weight: 400; }
+.back-link:hover .ja { text-decoration: underline; }
+.operator { margin: 14px 0 0; }
+.operator .vi { margin-top: 2px; }

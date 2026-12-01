@@ -69,6 +69,17 @@
   .more .vi { color:rgba(255,255,255,.85); font-size:11.5px; margin-top:3px; }
   .more:hover { background:var(--red-dark); }
 
+  .about { background:var(--gray-bg); padding:40px 0; }
+  .about-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--red); border-radius:3px; padding:24px; }
+  .about h2 { font-size:18px; font-weight:700; margin:0 0 10px; line-height:1.5; }
+  .about h2 .vi { font-size:12px; margin-top:4px; }
+  .about p { margin:0 0 16px; font-size:14.5px; }
+  .about p .vi { font-size:12.5px; margin-top:4px; }
+  .about-links { display:flex; flex-wrap:wrap; gap:10px; }
+  .about-links a { display:inline-block; border:1px solid var(--black); color:var(--black); text-decoration:none; font-weight:700; font-size:13px; padding:9px 16px; border-radius:3px; }
+  .about-links a:hover { background:var(--black); color:var(--white); }
+  .operator { margin:12px 0 0; }
+
   .contact { background:var(--black); color:var(--white); padding:46px 0; }
   .contact h2 { font-size:20px; margin:0 0 22px; padding-bottom:12px; border-bottom:2px solid var(--red); }
   .contact h2 .vi { color:rgba(255,255,255,.72); font-size:12px; margin-top:5px; }
@@ -169,6 +180,25 @@
   </div>
 </section>
 
+<section class="about">
+  <div class="wrap">
+    <div class="about-box">
+      <h2>
+        <span class="ja">空き家の管理人について</span>
+        <span class="vi">Về Người Quản Lý Nhà</span>
+      </h2>
+      <p>
+        <span class="ja">物件探しから購入、管理、売却までお手伝いします。</span>
+        <span class="vi">Chúng tôi hỗ trợ từ tìm nhà, mua, quản lý đến bán.</span>
+      </p>
+      <div class="about-links">
+        <a href="https://imura451.github.io/akiya/ja/index.html" target="_blank" rel="noopener">日本語のサイトを見る</a>
+        <a href="https://imura451.github.io/akiya/vi/index.html" target="_blank" rel="noopener" lang="vi">Xem trang tiếng Việt</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contact">
   <div class="wrap">
     <h2>
@@ -200,7 +230,10 @@
     <strong>株式会社Minobordo（ガイコクジンコネクト）</strong><br>
     〒474-0073 愛知県大府市東新町三丁目68番地<br>
     TEL 090-1728-4593　／　FAX 0562-57-2778　／　<a href="mailto:gaikokujin18@gmail.com">gaikokujin18@gmail.com</a><br>
-    <a href="https://gaikokujinconnect.jp" target="_blank" rel="noopener">https://gaikokujinconnect.jp</a>
+    <p class="operator">
+      <span class="ja">運営：<a href="https://imura451.github.io/akiya/ja/index.html" target="_blank" rel="noopener">空き家の管理人</a>（株式会社Minobordo）</span>
+      <span class="vi">Vận hành: <a href="https://imura451.github.io/akiya/vi/index.html" target="_blank" rel="noopener">Người Quản Lý Nhà</a> (Minobordo Inc.)</span>
+    </p>
   </div>
 </footer>
 
