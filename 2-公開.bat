@@ -41,14 +41,7 @@ echo.
 echo ============================================================
 echo  送信しました。
 echo ------------------------------------------------------------
-echo  このあと GitHub の画面で、1つだけ設定が必要です。
-echo.
-echo   1. https://github.com/minobordo49-ship-it/bukken-share を開く
-echo   2. 上のほうにある Settings を開く
-echo   3. 左メニューの Pages を開く
-echo   4. Build and deployment の Source を GitHub Actions にする
-echo.
-echo  2分から3分後に、次のURLで見られるようになります。
+echo  2?3分後に、次のURLに反映されます。
 echo.
 echo  https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/
 echo ============================================================
