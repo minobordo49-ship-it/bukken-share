@@ -35,7 +35,6 @@ URLを知られたら見られます。**取り消すことはできません。
 
 ```
 09_bukken/
-├─ .github/workflows/pages.yml     公開の自動化
 ├─ .gitignore                      _社内メモ/ を除外
 ├─ docs/                           ここがそのまま公開されます
 │   ├─ index.html                  入口。物件の情報は載せていません
@@ -54,32 +53,23 @@ URLを知られたら見られます。**取り消すことはできません。
 
 ---
 
-## はじめての公開（1回だけ）
+## 公開の設定（2026-12-01 設定済み）
 
-### 1. GitHub で空の保存先を作る
+もう済んでいます。記録として残しておきます。
 
-https://github.com/new を開いて、
+| 項目 | 設定 |
+|---|---|
+| 保存先 | https://github.com/minobordo49-ship-it/bukken-share |
+| 公開範囲 | Public |
+| Pages の Source | **Deploy from a branch** |
+| Branch | `main` |
+| Folder | **`/docs`** |
 
-- Repository name … `bukken-share`
-- **Public** を選ぶ
-- **README も .gitignore も追加しない**（空のまま作る）
+設定画面：https://github.com/minobordo49-ship-it/bukken-share/settings/pages
 
-作成後のURL（`https://github.com/minobordo49-ship-it/bukken-share`）をコピーしておきます。
+**GitHub Actions は使っていません。** `main` に送れば `docs/` の中身がそのまま公開されます。
 
-### 2. `1-初回設定.bat` をダブルクリック
-
-URLの貼り付けを求められるので、1でコピーしたものを貼って Enter。
-
-### 3. GitHub で Pages を有効にする
-
-1. `https://github.com/minobordo49-ship-it/bukken-share` を開く
-2. 上の **Settings**
-3. 左メニューの **Pages**
-4. Build and deployment の **Source** を **GitHub Actions** にする
-
-2〜3分で公開されます。
-
-### 4. できあがったURL
+### 公開されているURL
 
 ```
 https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/
@@ -99,23 +89,22 @@ https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu
 
 ### ページが 404 になる
 
-**ほとんどの場合、Pages の設定がオンになっていません。**
+まず https://github.com/minobordo49-ship-it/bukken-share/settings/pages を開いて、
+次のとおりになっているか確認してください。
 
-1. https://github.com/minobordo49-ship-it/bukken-share/settings/pages を開く
-2. 「Build and deployment」の **Source** が **「GitHub Actions」** になっているか確認する
-3. なっていなければ、そう変える
-4. そのあと `2-公開.bat` をダブルクリックして、もう一度送る
-5. 2分から3分待つ
+| 項目 | 正しい設定 |
+|---|---|
+| Source | **Deploy from a branch** |
+| Branch | **main** |
+| Folder | **/docs** |
 
-### 設定したのに、まだ 404
+違っていたら直して **Save**。1分から2分で直ります。
 
-公開の作業が失敗しているかもしれません。
+### 送ったのに内容が古いまま
 
-https://github.com/minobordo49-ship-it/bukken-share/actions
-
-を開いて、一番上の行に**赤い×**が付いていたら失敗しています。その行を押すと理由が出ます。
-
-緑のチェックなら成功しているので、あと1分ほど待ってから、もう一度URLを開いてみてください。
+GitHub が反映するまで1分から2分かかります。
+そのあとも古いままなら、**Ctrl を押しながら F5** を押してください。
+ブラウザが古い内容を覚えています。
 
 ### ブラウザが古い画面を覚えている
 
