@@ -574,3 +574,7 @@ a.brand:hover .ja { text-decoration: underline; }
 .status-hanbai  { background: var(--red);   color: var(--white); }
 .status-shoukai { background: var(--white); color: var(--black); border: 1px solid var(--black); }
 .spec-table td .status { margin-left: 0; }
+/* 言語の切り替え（日本語・ベトナム語版 ⇔ 英語版） */
+.lang-switch { display: inline-block; font-size: 12.5px; font-weight: 700; color: var(--black);
+  border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; margin: 0 0 12px; text-decoration: none; }
+.lang-switch:hover { border-color: var(--black); }
