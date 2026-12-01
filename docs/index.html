@@ -5,43 +5,204 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>空き家の管理人「物件情報」</title>
+<meta name="description" content="株式会社Minobordoが取り扱う空き家・中古住宅のご案内です。日本語・ベトナム語併記。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
+  :root {
+    --white:#fff; --red:#e30613; --red-dark:#b8050f;
+    --black:#1a1a1a; --gray-bg:#f5f5f5; --line:#e0e0e0; --sub:#616161;
+  }
+  * { box-sizing: border-box; }
   body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: "Noto Sans JP", -apple-system, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-    color: #1a1a1a;
-    background: #f5f5f5;
-    line-height: 1.9;
-    letter-spacing: 0.03em;
-    padding: 24px;
+    margin:0;
+    font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+    color:var(--black); background:var(--white);
+    line-height:1.9; letter-spacing:.03em;
+    -webkit-text-size-adjust:100%;
   }
-  .box {
-    background: #fff;
-    border: 1px solid #e0e0e0;
-    border-top: 4px solid #e30613;
-    border-radius: 3px;
-    padding: 36px 32px;
-    max-width: 520px;
-    text-align: center;
+  img { max-width:100%; display:block; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  .ja { display:block; }
+  .vi { display:block; color:var(--sub); font-weight:400; letter-spacing:.01em; line-height:1.7; }
+
+  .site-header { border-bottom:1px solid var(--line); background:var(--white); }
+  .site-header .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:70px; }
+  .brand { font-weight:700; font-size:17px; line-height:1.35; }
+  .brand .vi { font-size:11px; }
+  .header-cta {
+    display:inline-block; background:var(--red); color:var(--white); text-decoration:none;
+    font-weight:700; font-size:13px; padding:10px 18px; border-radius:3px;
+    white-space:nowrap; line-height:1.35; text-align:center;
   }
-  h1 { font-size: 18px; margin: 0 0 4px; }
-  p { font-size: 14px; margin: 0; color: #616161; }
-  .brandvi { font-size: 12px; margin-bottom: 16px; }
-  .vi { display: block; font-size: 13px; margin-top: 6px; }
+  .header-cta .vi { color:rgba(255,255,255,.85); font-size:10px; }
+  .header-cta:hover { background:var(--red-dark); }
+
+  .lead { padding:40px 0 10px; }
+  .lead h1 { font-size:24px; font-weight:700; margin:0 0 10px; line-height:1.5; }
+  .lead h1 .vi { font-size:14px; margin-top:6px; }
+  .lead p { margin:0; font-size:15px; }
+  .lead p .vi { font-size:13px; margin-top:4px; }
+
+  section { padding:34px 0 60px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:22px; list-style:none; margin:0; padding:0; }
+  .card { border:1px solid var(--line); border-radius:3px; overflow:hidden; background:var(--white); display:flex; flex-direction:column; }
+  .card a.thumb { display:block; }
+  .card img { width:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .25s ease; }
+  .card a.thumb:hover img { transform:scale(1.04); }
+  .card-body { padding:20px; display:flex; flex-direction:column; flex:1; }
+  .pref { display:inline-block; background:var(--red); color:var(--white); font-size:11px; font-weight:700; letter-spacing:.1em; padding:4px 11px; border-radius:2px; margin-bottom:12px; align-self:flex-start; }
+  .card h2 { font-size:18px; font-weight:700; margin:0 0 12px; line-height:1.5; }
+  .card h2 .vi { font-size:12.5px; margin-top:5px; }
+  .spec { list-style:none; margin:0 0 16px; padding:0; border-top:1px solid var(--line); }
+  .spec li { border-bottom:1px solid var(--line); padding:9px 0; font-size:13.5px; display:flex; gap:10px; }
+  .spec .k { color:var(--sub); min-width:72px; font-size:12.5px; }
+  .spec .v { font-weight:700; }
+  .spec .v .vi { font-weight:400; font-size:11.5px; margin-top:2px; }
+  .price { font-size:14px; font-weight:700; color:var(--red); margin:0 0 16px; }
+  .price .vi { color:var(--sub); font-weight:400; font-size:12px; margin-top:3px; }
+  .more {
+    margin-top:auto; display:block; text-align:center; background:var(--red); color:var(--white);
+    text-decoration:none; font-weight:700; font-size:15px; padding:13px; border-radius:3px; line-height:1.4;
+  }
+  .more .vi { color:rgba(255,255,255,.85); font-size:11.5px; margin-top:3px; }
+  .more:hover { background:var(--red-dark); }
+
+  .contact { background:var(--black); color:var(--white); padding:46px 0; }
+  .contact h2 { font-size:20px; margin:0 0 22px; padding-bottom:12px; border-bottom:2px solid var(--red); }
+  .contact h2 .vi { color:rgba(255,255,255,.72); font-size:12px; margin-top:5px; }
+  .cgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .ccard { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.18); border-radius:3px; padding:20px; text-align:center; }
+  .ccard .label { display:block; font-size:11px; letter-spacing:.12em; color:rgba(255,255,255,.72); margin-bottom:8px; }
+  .ccard a { color:var(--white); text-decoration:none; font-size:21px; font-weight:700; word-break:break-all; line-height:1.4; }
+  .ccard a.small { font-size:15px; }
+  .ccard a:hover { color:var(--red); }
+  .line-btn { display:inline-block; background:var(--white); color:var(--black)!important; font-size:14px!important; padding:11px 20px; border-radius:3px; }
+  .line-btn:hover { background:var(--red); color:var(--white)!important; }
+
+  .site-footer { border-top:1px solid var(--line); padding:30px 0; font-size:13px; color:var(--sub); line-height:1.9; }
+  .site-footer strong { color:var(--black); font-size:14px; }
+  .site-footer a { color:var(--sub); }
+
+  @media (max-width:560px) {
+    .cards { grid-template-columns:1fr; }
+    .lead h1 { font-size:20px; }
+    .brand { font-size:15px; }
+  }
 </style>
 </head>
 <body>
-  <div class="box">
-    <h1>空き家の管理人「物件情報」</h1>
-    <p class="brandvi">Người Quản Lý Nhà — Thông tin bất động sản</p>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="ja">空き家の管理人「物件情報」</span>
+      <span class="vi">Người Quản Lý Nhà — Thông tin bất động sản</span>
+    </div>
+    <a class="header-cta" href="#contact">
+      <span class="ja">お問い合わせ</span>
+      <span class="vi">Liên hệ</span>
+    </a>
+  </div>
+</header>
+
+<div class="lead">
+  <div class="wrap">
+    <h1>
+      <span class="ja">取り扱い物件のご案内</span>
+      <span class="vi">Danh sách bất động sản</span>
+    </h1>
     <p>
-      ご案内しているURLから直接お開きください。
-      <span class="vi">Vui lòng mở trực tiếp bằng đường dẫn đã được gửi cho bạn.</span>
+      <span class="ja">賃料・価格はお問い合わせください。ベトナム語でご連絡いただけます。</span>
+      <span class="vi">Vui lòng liên hệ để biết giá thuê và giá bán. Bạn có thể liên hệ bằng tiếng Việt.</span>
     </p>
   </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <ul class="cards">
+
+      <!-- ▼ 物件をふやすときは、この <li> ごとコピーしてください -->
+      <li class="card">
+        <a class="thumb" href="b-yk7ftbzbxtdq/matsusaka-otsu/">
+          <img src="b-yk7ftbzbxtdq/matsusaka-otsu/images/01.jpg" alt="三重県松阪市大津町 平屋一戸建ての外観" loading="lazy">
+        </a>
+        <div class="card-body">
+          <span class="pref">三重県松阪市 / MIE</span>
+          <h2>
+            <span class="ja">大津町　木造平屋の一戸建て</span>
+            <span class="vi">Nhà trệt bằng gỗ tại Otsu-cho</span>
+          </h2>
+          <ul class="spec">
+            <li>
+              <span class="k">交通<br><span class="vi" style="display:inline">Ga</span></span>
+              <span class="v"><span class="ja">近鉄「東松阪」駅 徒歩3分</span><span class="vi">Đi bộ 3 phút từ ga Higashi-Matsusaka</span></span>
+            </li>
+            <li>
+              <span class="k">建物<br><span class="vi" style="display:inline">Nhà</span></span>
+              <span class="v"><span class="ja">木造平屋　123.34㎡</span><span class="vi">Nhà gỗ 1 tầng, 123.34㎡</span></span>
+            </li>
+            <li>
+              <span class="k">土地<br><span class="vi" style="display:inline">Đất</span></span>
+              <span class="v"><span class="ja">207.90㎡</span></span>
+            </li>
+            <li>
+              <span class="k">現況<br><span class="vi" style="display:inline">Tình trạng</span></span>
+              <span class="v"><span class="ja">空室</span><span class="vi">Đang trống</span></span>
+            </li>
+          </ul>
+          <p class="price">
+            <span class="ja">賃料・価格はお問い合わせください</span>
+            <span class="vi">Vui lòng liên hệ để biết giá</span>
+          </p>
+          <a class="more" href="b-yk7ftbzbxtdq/matsusaka-otsu/">
+            <span class="ja">詳しく見る</span>
+            <span class="vi">Xem chi tiết</span>
+          </a>
+        </div>
+      </li>
+      <!-- ▲ ここまでが1物件 -->
+
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>
+      <span class="ja">お問い合わせ</span>
+      <span class="vi">Liên hệ</span>
+    </h2>
+    <div class="cgrid">
+      <div class="ccard">
+        <span class="label">TEL</span>
+        <a href="tel:09017284593">090-1728-4593</a>
+      </div>
+      <div class="ccard">
+        <span class="label">E-MAIL</span>
+        <a class="small" href="mailto:gaikokujin18@gmail.com">gaikokujin18@gmail.com</a>
+      </div>
+      <div class="ccard">
+        <span class="label">LINE</span>
+        <a class="line-btn" href="https://line.me/ti/p/-yHHVfak1D" target="_blank" rel="noopener">
+          <span class="ja">LINEで相談する</span>
+          <span class="vi">Nhắn tin qua LINE</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <strong>株式会社Minobordo（ガイコクジンコネクト）</strong><br>
+    〒474-0073 愛知県大府市東新町三丁目68番地<br>
+    TEL 090-1728-4593　／　FAX 0562-57-2778　／　<a href="mailto:gaikokujin18@gmail.com">gaikokujin18@gmail.com</a><br>
+    <a href="https://gaikokujinconnect.jp" target="_blank" rel="noopener">https://gaikokujinconnect.jp</a>
+  </div>
+</footer>
+
 </body>
 </html>
