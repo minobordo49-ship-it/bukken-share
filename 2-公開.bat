@@ -37,7 +37,7 @@ if not %errorlevel%==0 goto PUSH_NG
 echo.
 echo  ‘—M‚µ‚Ü‚µ‚½B2•ª‚©‚ç3•ª‚Å”½‰f‚³‚ê‚Ü‚·B
 echo.
-echo  https://imura451.github.io/bukken/b-yk7ftbzbxtdq/matsusaka-otsu/
+echo  https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/
 echo.
 pause
 exit /b 0

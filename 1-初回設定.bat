@@ -20,7 +20,7 @@ echo  初回設定  このフォルダを GitHub につなぎます
 echo ------------------------------------------------------------
 echo  先に GitHub で Public の保存先を作っておいてください。
 echo  (中は空のまま。README なども追加しない)
-echo  例: https://github.com/Imura451/bukken
+echo  例: https://github.com/minobordo49-ship-it/bukken-share
 echo ============================================================
 echo.
 set "REPO_URL="
@@ -63,7 +63,7 @@ echo.
 echo  これで、2分から3分後にページが公開されます。
 echo.
 echo  相手に渡すURL:
-echo  https://imura451.github.io/bukken/b-yk7ftbzbxtdq/matsusaka-otsu/
+echo  https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/
 echo.
 echo  次回からは 2-公開.bat だけで更新できます。
 echo ============================================================

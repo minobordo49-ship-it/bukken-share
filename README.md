@@ -15,9 +15,9 @@ GitHub 上では誰でも中身を見られます。交渉に関わる情報は�
 URLを知っている人だけが辿り着けるようにしています。
 
 ```
-https://imura451.github.io/bukken/b-yk7ftbzbxtdq/matsusaka-otsu/
-                                  ^^^^^^^^^^^^^^
-                                  推測しにくい文字列
+https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/
+                                                   ^^^^^^^^^^^^^^
+                                                   推測しにくい文字列
 ```
 
 この文字列は `_社内メモ/_salt.txt` に控えてあります。
@@ -60,11 +60,11 @@ URLを知られたら見られます。**取り消すことはできません。
 
 https://github.com/new を開いて、
 
-- Repository name … `bukken`
+- Repository name … `bukken-share`
 - **Public** を選ぶ
 - **README も .gitignore も追加しない**（空のまま作る）
 
-作成後のURL（`https://github.com/Imura451/bukken`）をコピーしておきます。
+作成後のURL（`https://github.com/minobordo49-ship-it/bukken-share`）をコピーしておきます。
 
 ### 2. `1-初回設定.bat` をダブルクリック
 
@@ -72,7 +72,7 @@ URLの貼り付けを求められるので、1でコピーしたものを貼っ�
 
 ### 3. GitHub で Pages を有効にする
 
-1. `https://github.com/Imura451/bukken` を開く
+1. `https://github.com/minobordo49-ship-it/bukken-share` を開く
 2. 上の **Settings**
 3. 左メニューの **Pages**
 4. Build and deployment の **Source** を **GitHub Actions** にする
@@ -82,7 +82,7 @@ URLの貼り付けを求められるので、1でコピーしたものを貼っ�
 ### 4. できあがったURL
 
 ```
-https://imura451.github.io/bukken/b-yk7ftbzbxtdq/matsusaka-otsu/
+https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu/
 ```
 
 これを社員・パートナーに送ってください。**アカウントは要りません。**
