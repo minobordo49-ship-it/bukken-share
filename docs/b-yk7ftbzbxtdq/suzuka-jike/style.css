@@ -635,3 +635,6 @@ a.brand:hover .ja { text-decoration: underline; }
   .defects { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* 物件概要の表は薄いグレーの節の上にあるので、セルを白地にして価格（レッド）を読みやすくします */
+.spec-table td { background: var(--white); }
