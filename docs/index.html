@@ -128,6 +128,7 @@
   .gbadge-re   { background:var(--red); color:var(--white); }
   @media (max-width:720px) { .gnav { grid-template-columns:1fr; } }
 
+  .fxsec { padding:10px 0 44px; }
   .about { background:var(--gray-bg); padding:40px 0; }
   .about-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--red); border-radius:3px; padding:24px; }
   .about h2 { font-size:18px; font-weight:700; margin:0 0 10px; line-height:1.5; }
@@ -161,6 +162,8 @@
     .brand { font-size:15px; }
   }
 </style>
+<link rel="stylesheet" href="fx.css?v=1">
+<script src="fx.js?v=1" defer></script>
 </head>
 <body>
 
@@ -314,6 +317,7 @@
           <p class="price">
             <span class="ja">価格　10万円（掲載価格）</span>
             <span class="vi">Giá: 100.000 yên (giá niêm yết)</span>
+            <span class="fx-vnd" data-fx-jpy="100000"></span>
           </p>
           <a class="more" href="b-yk7ftbzbxtdq/matsusaka-otsu/">
             <span class="ja">詳しく見る</span>
@@ -358,6 +362,7 @@
           <p class="price">
             <span class="ja">価格　98万円（掲載価格）</span>
             <span class="vi">Giá: 980.000 yên (giá niêm yết)</span>
+            <span class="fx-vnd" data-fx-jpy="980000"></span>
           </p>
           <a class="more" href="b-yk7ftbzbxtdq/tsu-misato/">
             <span class="ja">詳しく見る</span>
@@ -417,6 +422,7 @@
           <p class="price">
             <span class="ja">価格　28万円（掲載価格）</span>
             <span class="vi">Giá: 280.000 yên (giá niêm yết)</span>
+            <span class="fx-vnd" data-fx-jpy="280000"></span>
           </p>
           <a class="more" href="b-yk7ftbzbxtdq/suzuka-jike/">
             <span class="ja">詳しく見る</span>
@@ -426,6 +432,12 @@
       </li>
 
     </ul>
+  </div>
+</section>
+
+<section class="fxsec" id="fx">
+  <div class="wrap">
+    <div data-fx-calc data-jpy="1000000"></div>
   </div>
 </section>
 
