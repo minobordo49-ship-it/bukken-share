@@ -34,7 +34,9 @@ https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu
 
 ### 注意
 
-検索には出しません（`noindex` ＋ `robots.txt`）。
+検索には出しません（各ページの `noindex`）。
+`robots.txt` は読み取りを許可しています（2026-12-05 変更）。断ってしまうと、LINEでリンクを送ったときの写真付きプレビューが作れず、検索エンジンも `noindex` の指示を読めなくなるためです。
+LINEのプレビュー用の画像は `docs/ogp.png`（一覧）と、各物件の `images/01.jpg` です。物件を足すときは、ページの `og:` で始まる行も書き換えてください。
 ただし**URLを知られたら見られますし、取り消すことはできません。**
 見られて困る情報は載せないでください。
 （交渉メモは `_社内メモ/` に置いてあり、GitHub には上がりません）
