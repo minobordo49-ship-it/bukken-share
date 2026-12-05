@@ -57,7 +57,12 @@ LINEのプレビュー用の画像は `docs/ogp.png`（一覧）と、各物件�
 │       │   ├─ en/index.html        日本語・英語
 │       │   ├─ style.css
 │       │   └─ images/  01.jpg〜10.jpg
-│       └─ suzuka-jike/             Rekiya
+│       ├─ suzuka-jike/             Rekiya
+│       │   ├─ index.html
+│       │   ├─ en/index.html
+│       │   ├─ style.css
+│       │   └─ images/  01.jpg〜10.jpg
+│       └─ tsu-misato/              Easykiya
 │           ├─ index.html
 │           ├─ en/index.html
 │           ├─ style.css
@@ -65,7 +70,8 @@ LINEのプレビュー用の画像は `docs/ogp.png`（一覧）と、各物件�
 ├─ _社内メモ/                       ★GitHubに上がりません
 │   ├─ _salt.txt
 │   ├─ matsusaka-otsu_交渉メモ.md
-│   └─ suzuka-jike_交渉メモ.md
+│   ├─ suzuka-jike_交渉メモ.md
+│   └─ tsu-misato_交渉メモ.md
 └─ 2-公開.bat
 ```
 
@@ -147,7 +153,7 @@ GitHub が反映するまで1分から2分かかります。
 https://minobordo49-ship-it.github.io/bukken-share/#re
 ```
 
-2026-12-05 時点：松阪＝Easykiya（仮）、鈴鹿市寺家＝Rekiya。
+2026-12-05 時点：松阪＝Easykiya（仮）、鈴鹿市寺家＝Rekiya、津市美里町南長野＝Easykiya（井村さん指示）。
 
 物件を足すときは、その区分の `<section class="grade">` の中の `<ul class="cards">` にカードを貼り、
 上の入口（`.gnav`）の「◯件」も書き換えます。区分に物件が1件もないときは「準備中」の文（`grade-empty`）を出しておきます。
@@ -174,6 +180,9 @@ Akiyaサイト（空き家の管理人）の物件一覧も、同じ3つの区�
 |---|---|---|
 | 松阪市大津町 | ① 紹介中 | 10万円（掲載価格） |
 | 鈴鹿市寺家 | ① 紹介中 | 28万円（掲載価格） |
+| 津市美里町南長野 | ① 紹介中 | 98万円（掲載価格） |
+
+掲載元の「表面利回り」は載せていません。楽待では「想定30%以上は一律30%と表記」とされていて、根拠のある数字ではないためです。
 
 ベトナム語は「100.000 yên」、英語は「¥100,000」のように書いています。
 Akiyaサイトでは `data/properties.json` の `price` に数字を入れ、`priceOnRequest` を `false` にしています。
