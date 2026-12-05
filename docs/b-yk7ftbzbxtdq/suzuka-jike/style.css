@@ -1,0 +1,637 @@
+@charset "utf-8";
+
+/* ============================================================
+   三重県松阪市大津町 平屋一戸建て 物件紹介（日本語・ベトナム語併記）
+   配色：白 / レッド #E30613 / ブラック #1A1A1A / 薄いグレー #F5F5F5
+   ============================================================ */
+
+:root {
+  --white: #ffffff;
+  --red: #e30613;
+  --red-dark: #b8050f;
+  --black: #1a1a1a;
+  --gray-bg: #f5f5f5;
+  --line: #e0e0e0;
+  --sub: #616161;
+  --maxw: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+    "Yu Gothic", Meiryo, sans-serif;
+  font-weight: 400;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.9;
+  letter-spacing: 0.03em;
+  -webkit-text-size-adjust: 100%;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--black); }
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- 日越併記の基本 ---------- */
+.ja { display: block; }
+
+.vi {
+  display: block;
+  color: var(--sub);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.7;
+}
+
+/* ---------- 公開前チェック（公開時に削除） ---------- */
+.predraft {
+  background: #fff8e1;
+  border-bottom: 3px solid var(--red);
+  padding: 20px 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.predraft h2 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--red);
+  letter-spacing: 0.05em;
+}
+.predraft ul { margin: 0; padding-left: 1.3em; }
+.predraft li { margin-bottom: 4px; }
+
+/* ---------- ヘッダー ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(6px);
+}
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 62px;
+}
+.brand { font-weight: 700; font-size: 15px; line-height: 1.35; }
+.brand .vi { font-size: 11px; letter-spacing: 0.02em; }
+.header-cta {
+  display: inline-block;
+  background: var(--red);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 18px;
+  border-radius: 3px;
+  white-space: nowrap;
+  line-height: 1.35;
+  text-align: center;
+}
+.header-cta .vi { color: rgba(255, 255, 255, 0.85); font-size: 10px; }
+.header-cta:hover { background: var(--red-dark); }
+
+/* ---------- ヒーロー ---------- */
+.hero { padding: 36px 0 8px; }
+.hero-figure { position: relative; }
+.hero-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+}
+.hero-tag {
+  display: inline-block;
+  background: var(--red);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 5px 14px;
+  border-radius: 2px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 22px 0 6px;
+  letter-spacing: 0.02em;
+}
+.hero h1 .vi { font-size: 17px; margin-top: 8px; }
+.hero-spec {
+  margin: 18px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+  border-left: 4px solid var(--red);
+  padding-left: 14px;
+}
+.hero-spec .vi { font-size: 13px; font-weight: 400; margin-top: 4px; }
+
+/* ---------- セクション ---------- */
+section { padding: 52px 0; }
+section.alt { background: var(--gray-bg); }
+section[id] { scroll-margin-top: 72px; }
+
+.sec-title {
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 28px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--black);
+  letter-spacing: 0.04em;
+}
+.sec-title .vi { font-size: 13px; margin-top: 6px; }
+
+/* ---------- 3つの特徴 ---------- */
+.points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.points li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--red);
+  border-radius: 3px;
+  padding: 24px 20px;
+}
+.points .num {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--red);
+  letter-spacing: 0.16em;
+  margin-bottom: 10px;
+}
+.points .big {
+  display: block;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+.points .big .vi { font-size: 12px; margin-top: 6px; }
+.points p { margin: 10px 0 0; font-size: 14px; }
+.points p .vi { font-size: 12.5px; margin-top: 5px; }
+
+/* ---------- ギャラリー ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+}
+.gallery figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--white);
+}
+.gallery button.shot {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  font: inherit;
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+.gallery button.shot:hover img { transform: scale(1.04); }
+.gallery figcaption {
+  padding: 10px 12px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  border-top: 1px solid var(--line);
+}
+.gallery figcaption .vi { font-size: 11.5px; font-weight: 400; margin-top: 3px; }
+
+.photo-note {
+  margin: 0 0 20px;
+  font-size: 13px;
+  color: var(--sub);
+}
+.photo-note .vi { font-size: 12px; }
+
+/* ---------- 拡大表示 ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 26, 26, 0.94);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 24px;
+}
+.lightbox.is-open { display: flex; }
+.lightbox img {
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  margin: 0 auto;
+  border-radius: 3px;
+}
+.lb-cap {
+  color: var(--white);
+  text-align: center;
+  font-size: 14px;
+  margin-top: 14px;
+  line-height: 1.7;
+}
+.lb-cap .vi { color: rgba(255, 255, 255, 0.72); font-size: 12px; }
+.lb-inner { max-width: 1000px; width: 100%; }
+.lb-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+  border: 0;
+  width: 48px;
+  height: 64px;
+  font-size: 26px;
+  cursor: pointer;
+  border-radius: 3px;
+  line-height: 1;
+}
+.lb-btn:hover { background: var(--red); }
+.lb-prev { left: 12px; }
+.lb-next { right: 12px; }
+.lb-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+  border: 0;
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 3px;
+  line-height: 1;
+}
+.lb-close:hover { background: var(--red); }
+
+/* ---------- 物件概要テーブル ---------- */
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  background: var(--white);
+}
+.spec-table th,
+.spec-table td {
+  border: 1px solid var(--line);
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: top;
+}
+.spec-table th {
+  width: 30%;
+  background: var(--gray-bg);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.spec-table th .vi,
+.spec-table td .vi { font-size: 12px; margin-top: 3px; }
+.spec-table td.ask { font-weight: 700; color: var(--red); }
+.spec-table td.ask .vi { color: var(--sub); font-weight: 400; }
+.spec-table .check { color: var(--sub); }
+
+.table-scroll { overflow-x: auto; }
+
+/* ---------- 周辺環境 ---------- */
+.around {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+.around li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--red);
+  border-radius: 3px;
+  padding: 16px 18px;
+  font-size: 15px;
+}
+.around .dist {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--red);
+  margin-top: 6px;
+}
+.around .dist .vi { color: var(--sub); font-weight: 400; font-size: 11.5px; }
+.around li .vi { font-size: 12px; margin-top: 3px; }
+
+/* ---------- 使い方 ---------- */
+.usage {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 18px;
+}
+.usage li {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 22px;
+  background: var(--white);
+}
+.usage h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.usage h3 .vi { font-size: 12.5px; margin-top: 5px; }
+.usage p { margin: 0; font-size: 14px; }
+.usage p .vi { font-size: 12.5px; margin-top: 5px; }
+
+/* ---------- 注意事項 ---------- */
+.notice {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.notice li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 16px 18px 16px 48px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  position: relative;
+}
+.notice li::before {
+  content: "!";
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  width: 20px;
+  height: 20px;
+  background: var(--red);
+  color: var(--white);
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+}
+.notice li .vi { font-size: 12.5px; margin-top: 4px; }
+
+/* ---------- お問い合わせ ---------- */
+.contact { background: var(--black); color: var(--white); }
+.contact .sec-title { color: var(--white); border-bottom-color: var(--red); }
+.contact .sec-title .vi { color: rgba(255, 255, 255, 0.72); }
+
+.ask-price {
+  background: var(--red);
+  color: var(--white);
+  padding: 20px 24px;
+  border-radius: 3px;
+  font-size: 19px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+.ask-price .vi { color: rgba(255, 255, 255, 0.88); font-size: 13px; margin-top: 6px; }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.contact-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 3px;
+  padding: 22px;
+  text-align: center;
+}
+.contact-card .label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 10px;
+}
+.contact-card a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 700;
+  word-break: break-all;
+  line-height: 1.4;
+}
+.contact-card a.small { font-size: 16px; }
+.contact-card a:hover { color: var(--red); }
+.contact-card .hint {
+  display: block;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 8px;
+  line-height: 1.7;
+}
+.line-btn {
+  display: inline-block;
+  background: var(--white);
+  color: var(--black) !important;
+  font-size: 15px !important;
+  padding: 12px 22px;
+  border-radius: 3px;
+  margin-top: 4px;
+}
+.line-btn:hover { background: var(--red); color: var(--white) !important; }
+
+.vi-support {
+  margin-top: 26px;
+  padding: 16px 20px;
+  border: 1px dashed rgba(255, 255, 255, 0.4);
+  border-radius: 3px;
+  font-size: 14px;
+  text-align: center;
+}
+.vi-support .vi { color: rgba(255, 255, 255, 0.78); font-size: 13px; margin-top: 4px; }
+
+/* ---------- フッター ---------- */
+.site-footer {
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  padding: 34px 0;
+  font-size: 13px;
+  color: var(--sub);
+  line-height: 1.9;
+}
+.site-footer strong { color: var(--black); font-size: 14px; }
+.site-footer a { color: var(--sub); }
+.source-note {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+
+/* ---------- スマホ ---------- */
+@media (max-width: 860px) {
+  .points { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 24px; }
+  .hero h1 .vi { font-size: 15px; }
+  .sec-title { font-size: 20px; }
+  section { padding: 40px 0; }
+  .spec-table { font-size: 14px; }
+  .spec-table th, .spec-table td { padding: 11px 12px; }
+  .spec-table th { width: 38%; white-space: normal; }
+  .lb-btn { width: 40px; height: 54px; font-size: 22px; }
+  .contact-card a { font-size: 20px; }
+}
+
+@media (max-width: 560px) {
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .gallery figcaption { padding: 8px 9px 10px; font-size: 11.5px; }
+  .gallery figcaption .vi { font-size: 10.5px; }
+  .brand { font-size: 13px; }
+  .header-cta { font-size: 12px; padding: 9px 13px; }
+}
+
+/* ---------- 印刷 ---------- */
+@media print {
+  .site-header, .header-cta, .lightbox, .predraft { display: none !important; }
+  body { line-height: 1.7; }
+  section { padding: 18px 0; page-break-inside: avoid; }
+  .contact { background: #fff; color: #000; }
+  .contact .sec-title { color: #000; }
+  .contact-card { border: 1px solid #999; }
+  .contact-card a, .contact-card .label, .contact-card .hint { color: #000; }
+}
+
+/* ---------- 空き家の管理人とのつながり ---------- */
+a.brand { text-decoration: none; color: var(--black); }
+a.brand:hover .ja { text-decoration: underline; }
+.back-link {
+  display: block;
+  width: fit-content;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--black);
+  text-decoration: none;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+.back-link .vi { font-size: 11.5px; font-weight: 400; }
+.back-link:hover .ja { text-decoration: underline; }
+.operator { margin: 14px 0 0; }
+.operator .vi { margin-top: 2px; }
+/* ---------- 物件の段階バッジ（3種類） ----------
+   status-shoukai … 紹介中（市場に出ている物件。掲載価格を表示）
+   status-soudan  … 価格応相談（交渉中。価格は伏せる）
+   status-hanbai  … 販売中（自社所有。当社の販売価格を表示）
+   ------------------------------------------------ */
+.status {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 5px 12px;
+  border-radius: 2px;
+  line-height: 1.5;
+  vertical-align: top;
+  margin-left: 6px;
+}
+.status .ja, .status .vi { display: inline; color: inherit; }
+.status .vi { font-weight: 400; margin-left: 0.6em; opacity: 0.88; letter-spacing: 0.01em; }
+.status-soudan  { background: var(--black); color: var(--white); }
+.status-hanbai  { background: var(--red);   color: var(--white); }
+.status-shoukai { background: var(--white); color: var(--black); border: 1px solid var(--black); }
+.spec-table td .status { margin-left: 0; }
+/* 言語の切り替え（日本語・ベトナム語版 ⇔ 英語版） */
+.lang-switch { display: inline-block; font-size: 12.5px; font-weight: 700; color: var(--black);
+  border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; margin: 0 0 12px; text-decoration: none; }
+.lang-switch:hover { border-color: var(--black); }
+/* =================================================================
+   鈴鹿市寺家のページだけの追加
+   ================================================================= */
+/* 区分の札（Rekiya）。価格応相談のバッジの横に並べます */
+.grade-badge {
+  display: inline-block;
+  background: var(--red);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 5px 12px;
+  border-radius: 2px;
+  margin: 0 0 14px 6px;
+}
+.grade-badge .vi { display: inline; color: inherit; font-weight: 400; margin-left: 0.5em; }
+/* 元の写真が小さいので、引き伸ばさない */
+.hero-figure img { max-width: 720px; display: block; }
+/* 室内の写真は縦長なので、縦長の枠で見せる */
+.gallery { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.gallery img { aspect-ratio: 3 / 4; }
+.gallery figure:first-child img { aspect-ratio: 3 / 4; object-position: 30% center; }
+/* 区分の説明 */
+.grade-note {
+  margin: 22px 0 0;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--red);
+  padding: 14px 18px;
+  font-size: 14px;
+}
+.grade-note strong { font-size: 15px; }
+.grade-note .vi { font-size: 12.5px; margin-top: 4px; }
+/* 気になるところ（正直にお伝えする欄） */
+.defects {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.defects li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 14px 16px;
+  font-size: 14.5px;
+}
+.defects li strong { display: block; font-size: 15.5px; margin-bottom: 2px; }
+.defects li .vi { font-size: 12.5px; margin-top: 4px; }
+.defects-lead { margin: -10px 0 20px; font-size: 14px; }
+.defects-lead .vi { font-size: 12.5px; margin-top: 4px; }
+@media (max-width: 640px) {
+  .defects { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+}

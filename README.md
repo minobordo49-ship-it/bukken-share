@@ -50,14 +50,20 @@ https://minobordo49-ship-it.github.io/bukken-share/b-yk7ftbzbxtdq/matsusaka-otsu
 │   ├─ index.html                  入口。物件の情報は載せていません
 │   ├─ robots.txt                  検索よけ
 │   └─ b-yk7ftbzbxtdq/
-│       └─ matsusaka-otsu/
+│       ├─ matsusaka-otsu/          Easykiya（仮）
+│       │   ├─ index.html           日本語・ベトナム語
+│       │   ├─ en/index.html        日本語・英語
+│       │   ├─ style.css
+│       │   └─ images/  01.jpg〜10.jpg
+│       └─ suzuka-jike/             Rekiya
 │           ├─ index.html
+│           ├─ en/index.html
 │           ├─ style.css
 │           └─ images/  01.jpg〜10.jpg
 ├─ _社内メモ/                       ★GitHubに上がりません
 │   ├─ _salt.txt
-│   └─ matsusaka-otsu_交渉メモ.md
-├─ 1-初回設定.bat
+│   ├─ matsusaka-otsu_交渉メモ.md
+│   └─ suzuka-jike_交渉メモ.md
 └─ 2-公開.bat
 ```
 
@@ -120,6 +126,31 @@ GitHub が反映するまで1分から2分かかります。
 
 一度 404 を見たあとは、ブラウザが404を覚えていることがあります。
 **Ctrl キーを押しながら F5** を押すと、読み直します。
+
+---
+
+## 3つの区分（2026-12-05 決定）
+
+一覧ページは、物件を3つの区分に分けて並べています。
+
+| 区分 | 読み | ベトナム語 | 意味 | 一覧での場所 |
+|---|---|---|---|---|
+| **Neokiya** | ネオキヤ | An tâm | 状態がよく、安心して持てる家。価格は高め | `#neo` |
+| **Easykiya** | イージーキヤ | Dễ cho thuê | 手をかけずに、そのまま貸せる家 | `#easy` |
+| **Rekiya** | レキヤ | Tiềm năng | 手を入れる・建て替えることで価値を伸ばせる家。価格はいちばん手頃 | `#re` |
+
+区分ごとに見せたいときは、URLの最後に付けて送ります。
+
+```
+https://minobordo49-ship-it.github.io/bukken-share/#re
+```
+
+2026-12-05 時点：松阪＝Easykiya（仮）、鈴鹿市寺家＝Rekiya。
+
+物件を足すときは、その区分の `<section class="grade">` の中の `<ul class="cards">` にカードを貼り、
+上の入口（`.gnav`）の「◯件」も書き換えます。区分に物件が1件もないときは「準備中」の文（`grade-empty`）を出しておきます。
+
+Akiyaサイト（空き家の管理人）の物件一覧も、同じ3つの区分のタブで分けています（`07_property-lp/data/_書き方.md`）。
 
 ---
 
