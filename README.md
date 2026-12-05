@@ -63,16 +63,22 @@ LINEのプレビュー用の画像は `docs/ogp.png`（一覧）と、各物件�
 │       │   ├─ en/index.html
 │       │   ├─ style.css
 │       │   └─ images/  01.jpg〜10.jpg
-│       └─ tsu-misato/              Easykiya
+│       ├─ tsu-misato/              Easykiya
+│       │   ├─ index.html
+│       │   ├─ en/index.html
+│       │   ├─ style.css
+│       │   └─ images/  01.jpg〜10.jpg
+│       └─ iga-kibougaoka/          土地
 │           ├─ index.html
 │           ├─ en/index.html
 │           ├─ style.css
-│           └─ images/  01.jpg〜10.jpg
+│           └─ images/  01.jpg〜04.jpg
 ├─ _社内メモ/                       ★GitHubに上がりません
 │   ├─ _salt.txt
 │   ├─ matsusaka-otsu_交渉メモ.md
 │   ├─ suzuka-jike_交渉メモ.md
-│   └─ tsu-misato_交渉メモ.md
+│   ├─ tsu-misato_交渉メモ.md
+│   └─ iga-kibougaoka_交渉メモ.md
 └─ 2-公開.bat
 ```
 
@@ -161,6 +167,13 @@ https://minobordo49-ship-it.github.io/bukken-share/#re
 
 Akiyaサイト（空き家の管理人）の物件一覧も、同じ3つの区分のタブで分けています（`07_property-lp/data/_書き方.md`）。
 
+### 土地の欄（2026-12-05 追加）
+
+3つの区分は家を前提にしているため、**建物のない土地は「土地」の欄（`#land`）に別に並べます**。カードの札は `<span class="gbadge gbadge-land">土地</span>`、入口（`.gnav`）は4枚目の「土地」です。
+
+2026-12-05 時点：伊賀市希望ケ丘西（213㎡・更地）＝土地（井村さん指示）。
+
+Akiyaサイトでは、土地は `grade` を書かずに `type` を `"land"` にします。区分のタブには入らず、「すべての区分を見る」と種別「土地」で表示されます。
 ---
 
 ## 物件の段階と価格の出し方（3段階）
@@ -182,6 +195,7 @@ Akiyaサイト（空き家の管理人）の物件一覧も、同じ3つの区�
 | 松阪市大津町 | ① 紹介中 | 10万円（掲載価格） |
 | 鈴鹿市寺家 | ① 紹介中 | 28万円（掲載価格） |
 | 津市美里町南長野 | ① 紹介中 | 98万円（掲載価格） |
+| 伊賀市希望ケ丘西（土地） | ① 紹介中 | 1万円（掲載価格） |
 
 掲載元の「表面利回り」は載せていません。楽待では「想定30%以上は一律30%と表記」とされていて、根拠のある数字ではないためです。
 

@@ -98,12 +98,13 @@
   .more:hover { background:var(--red-dark); }
 
   /* ---------- 3つの区分（Neokiya / Easykiya / Rekiya） ---------- */
-  .gnav { list-style:none; margin:22px 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .gnav { list-style:none; margin:22px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
   .gnav a { display:block; height:100%; text-decoration:none; color:var(--black); background:var(--white);
     border:1px solid var(--line); border-top:4px solid var(--black); border-radius:3px; padding:14px 16px; line-height:1.6; }
   .gnav a:hover { border-color:var(--black); }
   .gnav .g-re a { border-top-color:var(--red); }
   .gnav .g-easy a { border-top-color:var(--sub); }
+  .gnav .g-land a { border-top-color:#bdbdbd; }
   .gnav .name { display:block; font-size:19px; font-weight:700; letter-spacing:.02em; }
   .gnav .read { font-size:11.5px; color:var(--sub); font-weight:400; margin-left:.5em; }
   .gnav .tag { display:block; font-size:13.5px; font-weight:700; color:var(--red); }
@@ -126,7 +127,9 @@
   .gbadge-neo  { background:var(--black); color:var(--white); }
   .gbadge-easy { background:var(--white); color:var(--black); border:1px solid var(--black); }
   .gbadge-re   { background:var(--red); color:var(--white); }
-  @media (max-width:720px) { .gnav { grid-template-columns:1fr; } }
+  .gbadge-land { background:var(--gray-bg); color:var(--black); border:1px solid #bdbdbd; }
+  @media (max-width:980px) { .gnav { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px) { .gnav { grid-template-columns:1fr; } }
 
   .fxsec { padding:10px 0 44px; }
   .about { background:var(--gray-bg); padding:40px 0; }
@@ -205,8 +208,8 @@
       </li>
     </ul>
 
-    <!-- 3つの区分への入口。押すと下のそれぞれの区分へ移ります。
-         URLの最後に #neo #easy #re を付けて送ると、その区分から見てもらえます -->
+    <!-- 3つの区分と「土地」への入口。押すと下のそれぞれの欄へ移ります。
+         URLの最後に #neo #easy #re #land を付けて送ると、その欄から見てもらえます -->
     <ul class="gnav">
       <li class="g-neo">
         <a href="#neo">
@@ -230,6 +233,14 @@
           <span class="tag">Tiềm năng</span>
           <span class="desc"><span class="ja">手を入れる・建て替えることで価値を伸ばせる家</span><span class="vi">Tăng giá trị nhờ cải tạo hoặc xây lại</span></span>
           <span class="count">1件 / 1 căn</span>
+        </a>
+      </li>
+      <li class="g-land">
+        <a href="#land">
+          <span class="name">土地<span class="read">とち</span></span>
+          <span class="tag">Đất trống</span>
+          <span class="desc"><span class="ja">建物のない土地。建てて使う方に</span><span class="vi">Đất không có nhà, dành cho người muốn xây mới</span></span>
+          <span class="count">1件 / 1 lô</span>
         </a>
       </li>
     </ul>
@@ -425,6 +436,68 @@
             <span class="fx-vnd" data-fx-jpy="280000"></span>
           </p>
           <a class="more" href="b-yk7ftbzbxtdq/suzuka-jike/">
+            <span class="ja">詳しく見る</span>
+            <span class="vi">Xem chi tiết</span>
+          </a>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 土地 ============
+     建物のない土地。3つの区分（家が前提）とは別に並べます。
+     カードの札は <span class="gbadge gbadge-land">土地</span> -->
+<section class="grade" id="land">
+  <div class="wrap">
+    <div class="grade-head">
+      <h2>土地</h2><span class="read">とち</span><span class="tag">Đất trống</span>
+    </div>
+    <p class="grade-desc">
+      <span class="ja">建物のない土地です。家を建てられるかどうか（道路への接し方など）は、物件ページに、分かっていることと確認中のことを分けて書いています。</span>
+      <span class="vi">Đất không có nhà. Việc có xây nhà được hay không (cách tiếp giáp đường, v.v.) được ghi trên trang của từng lô, tách riêng điều đã biết và điều đang kiểm tra.</span>
+    </p>
+    <ul class="cards">
+
+      <li class="card">
+        <a class="thumb" href="b-yk7ftbzbxtdq/iga-kibougaoka/">
+          <img src="b-yk7ftbzbxtdq/iga-kibougaoka/images/01.jpg" alt="三重県伊賀市希望ケ丘西の土地" loading="lazy">
+        </a>
+        <div class="card-body">
+          <div class="tags">
+            <span class="gbadge gbadge-land">土地</span>
+            <span class="pref">三重県伊賀市 / MIE</span>
+            <span class="status status-shoukai"><span class="ja">紹介中</span><span class="vi">Đang giới thiệu</span></span>
+          </div>
+          <h2>
+            <span class="ja">希望ケ丘西　建物のない土地</span>
+            <span class="vi">Đất trống tại Kibogaoka-nishi</span>
+          </h2>
+          <ul class="spec">
+            <li>
+              <span class="k">交通<br><span class="vi" style="display:inline">Ga</span></span>
+              <span class="v"><span class="ja">JR「新堂」駅 車で約11分</span><span class="vi">Khoảng 11 phút ô tô từ ga Shindo</span></span>
+            </li>
+            <li>
+              <span class="k">土地<br><span class="vi" style="display:inline">Đất</span></span>
+              <span class="v"><span class="ja">213.00㎡（地目：雑種地）</span><span class="vi">213.00㎡ (loại đất: đất tạp)</span></span>
+            </li>
+            <li>
+              <span class="k">現況<br><span class="vi" style="display:inline">Tình trạng</span></span>
+              <span class="v"><span class="ja">更地（草と木が伸びています）</span><span class="vi">Đất trống (cỏ và cây mọc um tùm)</span></span>
+            </li>
+            <li>
+              <span class="k">状態<br><span class="vi" style="display:inline">Lưu ý</span></span>
+              <span class="v"><span class="ja">接道は調査中。建てられるかは要確認</span><span class="vi">Đang kiểm tra tiếp giáp đường. Khả năng xây dựng: cần xác nhận</span></span>
+            </li>
+          </ul>
+          <p class="price">
+            <span class="ja">価格　1万円（掲載価格）</span>
+            <span class="vi">Giá: 10.000 yên (giá niêm yết)</span>
+            <span class="fx-vnd" data-fx-jpy="10000"></span>
+          </p>
+          <a class="more" href="b-yk7ftbzbxtdq/iga-kibougaoka/">
             <span class="ja">詳しく見る</span>
             <span class="vi">Xem chi tiết</span>
           </a>
